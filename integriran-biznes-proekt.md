@@ -2,7 +2,7 @@
 
 > Направление: **Applied Business Projects** · Актуализирано: ноември 2026 г.
 >
-> Свързани материали: [Дигитални иновации](digitalni-inovacii.md) · [Design Thinking](design-thinking.md) · [Lean Startup](lean-startup.md) · [Дигитална трансформация](digitalna-transformacia.md) · [ChatGPT за AI for Business](chatgpt-rakovodstvo-ai-for-business.md) · [Claude за AI for Business](claude-rakovodstvo-ai-for-business.md)
+> Свързани материали: [Дигитални иновации](digitalni-inovacii.md) · [Design Thinking](design-thinking.md) · [Lean Startup](lean-startup.md) · [Дигитална трансформация](digitalna-transformacia.md) · [ChatGPT за AI for Business](chatgpt-rakovodstvo-ai-for-business.md) · [Claude за AI for Business](claude-rakovodstvo-ai-for-business.md) · [AI за бизнес: индивидуален проект за 12 клас](ai-za-biznes-integriran-proekt.md)
 
 Това е проектът, в който всичко се събира. Работите в екип по реален проблем и минавате целия път: разбирате хората, намирате идея, правите прототип, проверявате го, смятате дали има смисъл финансово, сравнявате се с конкурентите и защитавате решението си пред публика. AI е ваш помощник на всяка стъпка, но решенията и доказателствата са ваши.
 
