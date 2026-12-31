@@ -82,3 +82,18 @@
 Не давай оценка за непроверена функция. Направи малък тест с разрешени данни, запази вход и изход, запиши защо избраният инструмент е по-добър от алтернативата.
 
 [Назад към 16-те туториъла](README.md) · [Основни инструменти за маркетинг и AI – оригинален справочник](../marketing-ai-instrumenti.md)
+
+## 7. Специализирани AI инструменти и платформи за социални мрежи
+
+[9 практически работилници Social Media AI Lab 2027](social-media/README.md) с инструкции, промптове и учебни данни.
+
+| Инструмент | Приложение | Учебен режим |
+|---|---|---|
+| [CapCut AI](https://www.capcut.com/tools/desktop-ai-power) | Монтаж, прекадриране и автоматични субтитри; Reels, TikTok, Shorts | Собствен запис; проверка на всички субтитри и права. |
+| [TikTok Symphony](https://ads.tiktok.com/business/en/blog/tiktok-symphony-ai-creative-suite) | AI рекламни концепции и видео | Демо/разрешен бизнес акаунт; без реални кампании. |
+| [TikTok Creative Center](https://ads.tiktok.com/creative/creativeCenter) (платформа за проучване) | Наблюдение на формати и публични рекламни примери | Не копирай и не обещавай вирусност. |
+| [Metricool AI/MCP](https://metricool.com/metricool-ai-mcp-guide/) | Помощ при анализ, отчет и календар | Демонстрация или синтетични данни; не свързвай профили без разрешение. |
+| [Buffer MCP](https://buffer.com/mcp) | AI асистент за чернови, календар и анализ | Само чернови; контрол на правата за публикуване. |
+| [Meta Business Suite](https://en-gb.facebook.com/business/learn/lessons/introduction-meta-business-suite) (платформа) | Facebook/Instagram планиране и Insights | Използвай макет или разрешен демо профил. |
+| [LinkedIn Analytics](https://www.linkedin.com/help/linkedin/answer/a523040/) (измерване) | Анализ на професионално съдържание | Собствени/агрегирани или синтетични данни. |
+| [YouTube Studio](https://support.google.com/youtube/answer/12942217) (измерване) | Shorts аналитика и оптимизация | Проверка на [обозначаване на AI](https://support.google.com/youtube/answer/14328491). |

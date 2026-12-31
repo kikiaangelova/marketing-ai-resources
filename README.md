@@ -27,6 +27,8 @@
 
 **[AI инструменти за маркетинг · 2027](tutorials-2027/AI-TOOLS-2027.md)** — обновен справочник с инструменти, практически приложения, достъп, ограничения и алтернативи. Официални източници, сверени на 31.12.2026 г. Материалите са на български и допълват съществуващата библиотека.
 
+**[Social Media AI Lab 2027 — 9 нови практически туториъла](tutorials-2027/social-media/README.md)** — Instagram, TikTok, Facebook, LinkedIn, YouTube, social listening, AI инструменти, аналитика и 14-дневен календар.
+
 ## 12 AI решения за бизнеса / 12 AI business projects
 
 **[Отвори 12-те практически туториала / Open all 12 hands-on tutorials](tutorial-12-ai-biznes-proekti.md).**
